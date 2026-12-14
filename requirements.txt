@@ -7,11 +7,3 @@ matplotlib
 pytest
 datasets
 
-numpy
-matplotlib
-pytest
-datasets
-numpy
-matplotlib
-pytest
-datasets
